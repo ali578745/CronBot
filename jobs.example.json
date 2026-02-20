@@ -2,82 +2,36 @@
   "version": 1,
   "jobs": [
     {
-      "id": "example-every-script",
-      "name": "Run script every 5 seconds",
-      "enabled": true,
+      "id": "water-reminder",
+      "name": "Drink Water",
+
       "schedule": {
         "kind": "every",
         "everyMs": 5000,
-        "at": null,
-        "atMs": null,
-        "expr": null,
-        "tz": null
-      },
-      "payload": {
-        "kind": "exec",
-        "message":"py \"C:\\testpy\\test.py\""
-      },
-      "state": {
-        "nextRunAtMs": null,
-        "lastRunAtMs": null,
-        "lastStatus": null,
-        "lastError": null
-      },
-      "createdAtMs": 0,
-      "updatedAtMs": 0,
-      "deleteAfterRun": false
-    },
-    {
-      "id": "example-cron-script",
-      "name": "Run script every minute (cron)",
-      "enabled": true,
-      "schedule": {
-        "kind": "cron",
-        "expr": "*/1 * * * *",
-        "everyMs": null,
-        "at": null,
-        "atMs": null,
         "tz": "Asia/Karachi"
       },
+
       "payload": {
-        "kind": "exec",
-        "message": "\"C:\\Python312\\python.exe\" \"C:\\CronBot\\scripts\\cron_example.py\""
+        "message": "Time to drink water 💧"
       },
-      "state": {
-        "nextRunAtMs": null,
-        "lastRunAtMs": null,
-        "lastStatus": null,
-        "lastError": null
-      },
-      "createdAtMs": 0,
-      "updatedAtMs": 0,
+
       "deleteAfterRun": false
-    },
-    {
-      "id": "example-at-script",
-      "name": "Run script once at a specific date",
-      "enabled": true,
+    },{
+      "id": "washroom-reminder",
+      "name": "Washroom Reminder",
+
       "schedule": {
-        "kind": "at",
-        "at": "2026-02-20 10:00",
-        "tz": "Asia/Karachi",
-        "everyMs": null,
-        "expr": null,
-        "atMs": null
+        "kind": "every",
+        "everyMs": 10000,
+        "tz": "Asia/Karachi"
       },
+
       "payload": {
-        "kind": "exec",
-        "message": "\"C:\\Python312\\python.exe\" \"C:\\CronBot\\scripts\\one_time.py\""
+        "message": "Time to drink water 💧"
       },
-      "state": {
-        "nextRunAtMs": null,
-        "lastRunAtMs": null,
-        "lastStatus": null,
-        "lastError": null
-      },
-      "createdAtMs": 0,
-      "updatedAtMs": 0,
-      "deleteAfterRun": true
+
+      "deleteAfterRun": false
+
     }
   ]
 }

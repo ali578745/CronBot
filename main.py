@@ -68,33 +68,8 @@ def normalize_jobs_json(store_path: Path) -> None:
 
 # This function is called whenever a job is due
 async def on_job(job):
-    # If payload.kind == "exec", run payload.message as a command/script
-    if getattr(job.payload, "kind", None) == "exec":
-        cmd = (job.payload.message or "").strip()
-        if not cmd:
-            raise ValueError("exec payload.message is empty")
-
-        print(f"[EXEC] name={job.name} cmd={cmd}")
-
-        # Run in a background thread so we don't block asyncio
-        def run():
-            return subprocess.run(cmd, shell=True, capture_output=True, text=True)
-
-        result = await asyncio.to_thread(run)
-
-        if result.returncode != 0:
-            raise RuntimeError(result.stderr.strip() or f"Command failed with code {result.returncode}")
-
-        out = (result.stdout or "").strip()
-        if out:
-            print(out)
-
-        return "ok"
-
-    # Default behavior: print the message
-    print(f"[JOB] name={job.name} message={job.payload.message}")
+    print(f"[REMINDER] {job.name}: {job.payload.message}")
     return "ok"
-
 
 async def main():
     store_path = Path("jobs.json")
