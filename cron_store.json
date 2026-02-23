@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "8c538de1",
+      "name": "Shower V2",
+      "enabled": true,
+      "schedule": {
+        "kind": "at",
+        "atMs": 1771572420000,
+        "everyMs": null,
+        "expr": null,
+        "tz": null
+      },
+      "payload": {
+        "message": "Take a Shower V2"
+      },
+      "state": {
+        "nextRunAtMs": null,
+        "lastRunAtMs": 1771830900012,
+        "lastStatus": "ok",
+        "lastError": null
+      },
+      "createdAtMs": 1771564956414,
+      "updatedAtMs": 1771831581059,
+      "deleteAfterRun": false
+    },
+    {
+      "id": "b4e33760",
+      "name": "Submit Report",
+      "enabled": true,
+      "schedule": {
+        "kind": "at",
+        "atMs": 1645334400000,
+        "everyMs": null,
+        "expr": null,
+        "tz": null
+      },
+      "payload": {
+        "message": "Submit your report"
+      },
+      "state": {
+        "nextRunAtMs": null,
+        "lastRunAtMs": null,
+        "lastStatus": null,
+        "lastError": null
+      },
+      "createdAtMs": 1771832944843,
+      "updatedAtMs": 1771832944843,
+      "deleteAfterRun": false
+    }
+  ]
+}
